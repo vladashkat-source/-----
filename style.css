@@ -1,0 +1,40 @@
+ *{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: cadetblue;
+}
+
+header{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgb(28, 57, 47);
+}
+
+.nav-menu{
+    display: inherit;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 20px;
+    align-items: center;
+    list-style: none;
+}
+
+.aboutMe{
+     display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: top;
+    padding: 20px 50px;
+}
+
+.aboutMe img{
+    margin-right: 50px;
+}
+
+.aboutMe h2{
+    margin-bottom: 50px;
+}
